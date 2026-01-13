@@ -1,0 +1,21 @@
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Jupyter notebook by-products
+.ipynb_checkpoints/
+*.ipynb_convert
+
+# Editor settings
+.vscode/
+.history/
+
+# OS-specific cruft
+.DS_Store
+Thumbs.db
+
+# Large raw dataset (keep local only)
+export_v2 (1) (1).csv
